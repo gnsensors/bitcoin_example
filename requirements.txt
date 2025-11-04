@@ -1,0 +1,8 @@
+# Bitcoin Miner Dependencies
+# No external dependencies needed - we'll use Python standard library
+# to understand the low-level protocol better
+
+# Optional: for better performance
+# hashlib is built-in
+# socket is built-in
+# struct is built-in
